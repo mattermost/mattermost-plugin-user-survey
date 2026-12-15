@@ -1,7 +1,7 @@
 .SurveyQuestions {
     border-radius: 4px;
-    border-top: 1px solid rgba(63, 67, 80, 0.12);
-    background: white;
+    border-top: 1px solid rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.12);
+    background: var(--center-channel-bg, #FFF);
 
     &.vertical {
         padding-top: 24px;
@@ -10,7 +10,7 @@
 
     .header {
         padding: 24px 32px;
-        border-bottom: 1px solid rgba(63, 67, 80, 0.12);
+        border-bottom: 1px solid rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.12);
 
         h5 {
             font-size: 16px;
@@ -32,7 +32,7 @@
             }
 
             .questionHelpText {
-                color: #3D3C40B8;
+                color: rgba(var(--center-channel-color-rgb, 61, 60, 64), 0.72);
                 font-size: 12px;
                 font-style: normal;
                 font-weight: 400;

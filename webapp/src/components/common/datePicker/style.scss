@@ -7,10 +7,10 @@
 
     .rdp {
         padding: 12px;
-        border: 1px solid rgba(63, 67, 80, 0.08);
+        border: 1px solid rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.08);
         border-radius: 4px;
         margin: 0;
-        background: white;
+        background: var(--center-channel-bg, #FFF);
         box-shadow: 0 8px 24px 0 rgba(0, 0, 0, 0.12);
     }
 }

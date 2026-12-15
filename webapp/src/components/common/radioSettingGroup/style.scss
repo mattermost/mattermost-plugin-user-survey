@@ -26,14 +26,14 @@
             border-radius: 50%;
             -webkit-appearance: none;
             appearance: none;
-            background-color: white;
+            background-color: var(--center-channel-bg, #FFF);
             color: rgba(var(--center-channel-color-rgb), 0.24);
             cursor: pointer;
             font: inherit;
             place-content: center;
 
             &:checked {
-                border-color: var(--denim-button-bg);
+                border-color: var(--button-bg, var(--denim-button-bg));
             }
 
             &:checked::before {
@@ -44,7 +44,7 @@
                 width: 8px;
                 height: 8px;
                 border-radius: 50%;
-                background: var(--denim-button-bg);
+                background: var(--button-bg, var(--denim-button-bg));
                 content: "";
                 transform: scale(0);
                 transform-origin: center center;

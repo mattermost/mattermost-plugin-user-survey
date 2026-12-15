@@ -6,6 +6,9 @@ import type {MultiValue, SingleValue} from 'react-select';
 import Select from 'react-select';
 
 import Control from 'components/common/dropdown/control';
+import {getSelectStyles} from 'components/common/dropdown/selectStyles';
+
+const selectStyles = getSelectStyles<false>();
 
 export type DropdownOption = {
     value: string;
@@ -47,6 +50,7 @@ const Dropdown = ({options, value, defaultValue, onChange, scrollSelectedInView 
             value={selectedValue}
             options={options}
             components={customComponents}
+            styles={selectStyles}
             onChange={onChangeHandler}
         />
     );

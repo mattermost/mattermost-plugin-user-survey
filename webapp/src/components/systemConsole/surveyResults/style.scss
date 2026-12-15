@@ -2,12 +2,12 @@
 
 .SurveyResults {
     border-radius: 4px;
-    background: white;
+    background: var(--center-channel-bg, #FFF);
     box-shadow: 0 2px 3px 0 rgba(0, 0, 0, 0.08);
 
     .panelHeader {
         padding: 24px 32px;
-        border-bottom: 1px solid rgba(63, 67, 80, 0.12);
+        border-bottom: 1px solid rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.12);
 
         h5 {
             font-size: 16px;
@@ -28,9 +28,9 @@
 
         .resultHeader {
             padding: 12px 32px;
-            border-top: 1px solid rgba(63, 67, 80, 0.08);
-            border-bottom: 1px solid rgba(63, 67, 80, 0.08);
-            color: rgba(63, 67, 80, 0.64);
+            border-top: 1px solid rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.08);
+            border-bottom: 1px solid rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.08);
+            color: rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.64);
             font-weight: bold;
 
             div {
@@ -49,8 +49,8 @@
         .surveyResultRow {
             align-items: center;
             padding: 11px 32px;
-            border-bottom: 1px solid rgba(63, 67, 80, 0.08);
-            color: #3F4350;
+            border-bottom: 1px solid rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.08);
+            color: var(--center-channel-color, #3F4350);
 
             div {
                 flex: 1;
@@ -85,7 +85,7 @@
 
             &.noSurveyResults {
                 padding: 20px;
-                color: rgba(63, 67, 80, 0.64);
+                color: rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.64);
                 font-size: 14px;
                 text-align: center;
             }

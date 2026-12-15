@@ -3,7 +3,7 @@
     height: 38px;
     flex-direction: row;
     padding: 0 8px;
-    border: 1px solid hsl(0deg, 0%, 0%, 80%);
+    border: 1px solid rgba(var(--center-channel-color-rgb, 0, 0, 0), 0.8);
     border-radius: 4px;
     box-shadow: none;
     gap: 8px;
@@ -25,6 +25,6 @@
     }
 
     .icon {
-        color: rgba(63, 67, 80, 0.64);
+        color: rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.64);
     }
 }

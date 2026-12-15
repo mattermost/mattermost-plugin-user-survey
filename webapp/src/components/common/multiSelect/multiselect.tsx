@@ -7,7 +7,11 @@ import AsyncSelect from 'react-select/async';
 import type {SelectComponentsConfig} from 'react-select/dist/declarations/src/components';
 
 import type {DropdownOption} from 'components/common/dropdown/dropdown';
+import {getSelectStyles} from 'components/common/dropdown/selectStyles';
+
 export type CustomComponentsDefinition = SelectComponentsConfig<DropdownOption, true, GroupBase<DropdownOption>>
+
+const selectStyles = getSelectStyles<true>();
 
 export type Props = {
     options: DropdownOption[];
@@ -30,6 +34,7 @@ function Multiselect({options, values, customComponents, onChange, searchOptions
             isClearable={true}
             value={values}
             components={customComponents}
+            styles={selectStyles}
             onChange={onChangeHandler}
             defaultOptions={options}
             cacheOptions={true}

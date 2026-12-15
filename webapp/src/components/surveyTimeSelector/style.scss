@@ -6,6 +6,6 @@
     }
 
     .icon {
-        color: rgba(63, 67, 80, 0.64);
+        color: rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.64);
     }
 }
